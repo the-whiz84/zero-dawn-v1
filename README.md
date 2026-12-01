@@ -1,6 +1,14 @@
-# www.zerodawn.tech Website
+# Zero-Dawn v1
 
-Zero-Dawn, a portfolio/personal static website created using **Hugo** (https://gohugo.io) and based on the **Toha** theme (https://hugo-toha.github.io). 
+![v1.the-whiz.dev preview](docs/preview.webp)
 
-This is V4 running on the latest version of Hugo and Toha theme. 
-It was also moved to a new domain and is now deployed using Netlify for free instead of paying for a hosting service.
+The first version of my personal portfolio, a static site built with [Hugo](https://gohugo.io) and the [Toha](https://hugo-toha.github.io) theme and deployed on Netlify.
+
+**Live site:** [v1.the-whiz.dev](https://v1.the-whiz.dev)
+
+## Run locally
+
+```bash
+npm install
+hugo server
+```
